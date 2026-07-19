@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 🏷️ [브랜드 교체 지점 1] 사이트 이름 -->
+    <title>STELLA — Premium Starter</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================= 상단 내비 (애플식 반투명 유리 바) ================= -->
+    <nav class="glass-nav">
+      <!-- 🏷️ [브랜드 교체 지점 2] 로고 -->
+      <a class="brand" href="#hero">STELLA</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- ================= ① 히어로: 풀스크린 영상 배경 ================= -->
+    <section class="hero" id="hero">
+      <!-- 🎬 video 폴더에 hero.mp4를 넣으면 영상 배경,
+           없으면 CSS 그라데이션이 대신 보임 (안전한 폴백!) -->
+      <video class="hero-video" autoplay muted loop playsinline
+             onerror="this.remove()">
+        <source src="video/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <!-- 🏷️ [브랜드 교체 지점 3] 메인 카피 -->
+        <h1 class="hero-title">다르게. 아름답게.</h1>
+        <p class="hero-sub">당신의 이야기를 세계 최고 수준의 화면으로.</p>
+        <a class="cta-button" href="#features">
+          더 알아보기 <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= ② 특징: 아이콘 카드 3종 ================= -->
+    <section class="section" id="features">
+      <h2 class="section-title reveal">왜 특별한가</h2>
+      <p class="section-sub reveal">디자인 · 정확성 · 몰입, 세 가지를 한 화면에.</p>
+
+      <div class="feature-grid">
+        <!-- 🏷️ [브랜드 교체 지점 4] 카드 아이콘/문구
+             아이콘 바꾸기: fa-gem 을 fontawesome.com 에서 찾은 다른 이름으로 -->
+        <div class="feature-card reveal">
+          <i class="fas fa-gem feature-icon"></i>
+          <h3>정교한 디자인</h3>
+          <p>토큰 기반 색·서체 시스템으로 어떤 브랜드로든 5분 만에 변신합니다.</p>
+        </div>
+        <div class="feature-card reveal">
+          <i class="fas fa-bolt feature-icon"></i>
+          <h3>가벼운 애니메이션</h3>
+          <p>스크롤에 반응해 스르륵 나타나는 모션 — 라이브러리 없이 순수 JS로.</p>
+        </div>
+        <div class="feature-card reveal">
+          <i class="fas fa-earth-asia feature-icon"></i>
+          <h3>어디에나</h3>
+          <p>기업 소개, 포트폴리오, 국가 홍보 — 구조는 그대로, 내용만 교체.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ③ 갤러리: 큰 이미지 스토리텔링 ================= -->
+    <section class="section dark" id="gallery">
+      <h2 class="section-title reveal">한 장면이 말하게 하라</h2>
+
+      <div class="gallery-row reveal">
+        <!-- 🏷️ [브랜드 교체 지점 5] 이미지 (본인 사진으로 교체) -->
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=70" alt="산의 밤" />
+          <figcaption>고요 속의 스케일</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=900&q=70" alt="호수" />
+          <figcaption>색이 곧 언어</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=70" alt="안개 숲" />
+          <figcaption>여백의 힘</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= ④ 마무리 CTA + 푸터 ================= -->
+    <section class="section" id="contact">
+      <h2 class="section-title reveal">시작할 준비가 되셨나요?</h2>
+      <p class="section-sub reveal">이 템플릿을 복사해 여러분의 프로젝트를 얹어보세요.</p>
+      <a class="cta-button solid reveal" href="#hero">
+        <i class="fas fa-rocket"></i> 프로젝트 시작하기
+      </a>
+    </section>
+
+    <footer class="site-footer">
+      <p>STELLA STARTER — built with HTML · CSS · JS</p>
+      <div class="social-icons">
+        <i class="fab fa-github"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
